@@ -1,0 +1,28 @@
+title: ajora
+url: https://ajora.github.io
+baseurl: ""
+
+permalink: /posts/:title.html
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+
+cloudflare_analytics_token: "1c5c074842e04fa297d4e3fb523c212d"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
